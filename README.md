@@ -13,6 +13,21 @@ Thanks to [@a-mavrides](https://github.com/a-mavrides) for creating the [origina
 **HACS custom repository URL** · `https://github.com/vantech14/eaton-scantronic-alarm-monitor-control`  
 [Installation](#installation) · [Releases](https://github.com/vantech14/eaton-scantronic-alarm-monitor-control/releases) · [Report an issue](https://github.com/vantech14/eaton-scantronic-alarm-monitor-control/issues)
 
+> [!WARNING]
+> **Security system integration – important information**
+>
+> Eaton Scantronic Alarm Monitor and Control is an independent, unofficial integration and is not affiliated with, endorsed by or supported by Eaton or Scantronic.
+>
+> This software is provided **AS IS**, without warranty. It must not be relied upon as the sole means of monitoring, controlling or receiving notifications from a security or life-safety system.
+>
+> Home Assistant, network connectivity, integration failures or software updates may result in delayed, incorrect or unavailable alarm status, notifications or control.
+>
+> Users are responsible for verifying correct operation, securing access to Home Assistant, ensuring that any associated automations operate safely, and maintaining the functionality of their alarm system.
+>
+> This integration is not a substitute for the manufacturer's approved alarm controls, keypads, signalling equipment or professional alarm monitoring services.
+>
+> Please review the [MIT licence](LICENSE) before installing or using this integration.
+
 <!-- ha-marketplace:exclude-start -->
 [![Open in Home Assistant Marketplace](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=vantech14&repository=eaton-scantronic-alarm-monitor-control&category=integration)
 
