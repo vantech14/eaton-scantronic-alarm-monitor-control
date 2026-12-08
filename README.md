@@ -13,6 +13,12 @@ Thanks to [@a-mavrides](https://github.com/a-mavrides) for creating the [origina
 **HACS custom repository URL** · `https://github.com/vantech14/eaton-scantronic-alarm-monitor-control`  
 [Installation](#installation) · [Releases](https://github.com/vantech14/eaton-scantronic-alarm-monitor-control/releases) · [Report an issue](https://github.com/vantech14/eaton-scantronic-alarm-monitor-control/issues)
 
+<!-- ha-marketplace:exclude-start -->
+[![Open in Home Assistant Marketplace](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=vantech14&repository=eaton-scantronic-alarm-monitor-control&category=integration)
+
+Click the button to open the integration in your own Home Assistant Marketplace and add it as a custom repository if prompted. Review the [installation and upgrade instructions](#installation) before installing.
+<!-- ha-marketplace:exclude-end -->
+
 ## What the integration provides
 
 | Function | What you get in Home Assistant |
