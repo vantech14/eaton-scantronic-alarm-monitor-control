@@ -1,5 +1,7 @@
 # Eaton Scantronic Alarm Monitor and Control
 
+[![Buy me a coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/vantech14)
+
 **Integration version 0.5.0**
 
 ![i-on BMS integration logo](custom_components/scantronic_alarm/brand/logo.png)
@@ -190,3 +192,9 @@ No installer/web login, `ssid` session or keypad simulation is used.
 
 Report issues at https://github.com/vantech14/eaton-scantronic-alarm-monitor-control/issues with your panel
 model, firmware, HA version and sanitized logs. Never post credentials or raw HAR files.
+
+## Support development
+
+This is a free, open-source community project. If you find the Eaton Scantronic Alarm Monitor and Control integration useful and would like to support ongoing development, testing and documentation of this fork, you can [buy me a coffee](https://buymeacoffee.com/vantech14). Contributions are entirely optional; all integration features remain available to everyone.
+
+[![Buy me a coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/vantech14)
