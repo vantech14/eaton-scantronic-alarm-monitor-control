@@ -4,7 +4,10 @@
 
 **Integration version 0.5.0**
 
-![i-on BMS integration logo](custom_components/scantronic_alarm/brand/logo.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="custom_components/scantronic_alarm/brand/dark_logo.png">
+  <img alt="Alarm Monitor &amp; Control — For Eaton Scantronic — Unofficial Home Assistant integration" src="custom_components/scantronic_alarm/brand/logo.png">
+</picture>
 
 Monitor and control an Eaton Scantronic i-on alarm panel from Home Assistant over your local network. The integration uses the panel’s HTTPS BMS API and has been used with the i-on40H+ on firmware 7.07.01.
 
@@ -27,6 +30,14 @@ Thanks to [@a-mavrides](https://github.com/a-mavrides) for creating the [origina
 > This integration is not a substitute for the manufacturer's approved alarm controls, keypads, signalling equipment or professional alarm monitoring services.
 >
 > Please review the [MIT licence](LICENSE) before installing or using this integration.
+
+### Trademark and affiliation notice
+
+This is an independent, unofficial, community-developed integration for Home Assistant. It is not affiliated with, endorsed by, sponsored by or supported by Eaton.
+
+Eaton and Scantronic are trademarks of their respective owners and are referenced solely to identify compatible products and systems.
+
+The integration's branding and artwork are independently created and do not represent official Eaton or Scantronic branding.
 
 <!-- ha-marketplace:exclude-start -->
 [![Open in Home Assistant Marketplace](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=vantech14&repository=eaton-scantronic-alarm-monitor-control&category=integration)
