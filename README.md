@@ -1,6 +1,6 @@
 # Eaton Scantronic Alarm Monitor and Control
 
-**Integration version 0.5.2**
+**Integration version 0.5.3**
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="custom_components/scantronic_alarm/brand/dark_logo@2x.png">
