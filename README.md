@@ -1,7 +1,5 @@
 # Eaton Scantronic Alarm Monitor and Control
 
-[![Buy me a coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/vantech14)
-
 **Integration version 0.5.2**
 
 <picture>
@@ -13,29 +11,6 @@ Monitor and control an Eaton Scantronic i-on alarm panel from Home Assistant ove
 
 **HACS custom repository URL** · `https://github.com/vantech14/eaton-scantronic-alarm-monitor-control`  
 [Installation](#installation) · [Releases](https://github.com/vantech14/eaton-scantronic-alarm-monitor-control/releases) · [Report an issue](https://github.com/vantech14/eaton-scantronic-alarm-monitor-control/issues)
-
-> [!WARNING]
-> **Security system integration – important information**
->
-> Eaton Scantronic Alarm Monitor and Control is an independent, unofficial integration and is not affiliated with, endorsed by or supported by Eaton or Scantronic.
->
-> This software is provided **AS IS**, without warranty. It must not be relied upon as the sole means of monitoring, controlling or receiving notifications from a security or life-safety system.
->
-> Home Assistant, network connectivity, integration failures or software updates may result in delayed, incorrect or unavailable alarm status, notifications or control.
->
-> Users are responsible for verifying correct operation, securing access to Home Assistant, ensuring that any associated automations operate safely, and maintaining the functionality of their alarm system.
->
-> This integration is not a substitute for the manufacturer's approved alarm controls, keypads, signalling equipment or professional alarm monitoring services.
->
-> Please review the [MIT licence](LICENSE) before installing or using this integration.
-
-### Trademark and affiliation notice
-
-This is an independent, unofficial, community-developed integration for Home Assistant. It is not affiliated with, endorsed by, sponsored by or supported by Eaton.
-
-Eaton and Scantronic are trademarks of their respective owners and are referenced solely to identify compatible products and systems.
-
-The integration's branding and artwork are independently created and do not represent official Eaton or Scantronic branding.
 
 <!-- ha-marketplace:exclude-start -->
 [![Open in Home Assistant Marketplace](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=vantech14&repository=eaton-scantronic-alarm-monitor-control&category=integration)
@@ -54,23 +29,6 @@ Click the button to open the integration in your own Home Assistant Marketplace 
 | Alarm and fault details | Last observed alarm, reported alarm type and triggering zone when supplied, alarm and fault counts, and individual equipment faults such as mains failure when reported. |
 | Connection health | Connection state, heartbeat and last-sync diagnostics, automatic reconnection and TLS certificate fingerprint verification. |
 
-## Changes since the original integration
-
-- **0.3.0** added Part D arming through Custom Bypass and three-second partition reads for faster keypad feedback. Polling reuses the fingerprint-verified HTTPS session, backs off after errors and protects newer live events from older responses. Repeated exit-time readings preserve the running countdown. Zone events stay live and full reconciliation runs independently every 60 seconds.
-- **0.4.0** made Home, Night and Custom Bypass independently assignable, preserving existing Home and Night choices. A partition diagnostic flags 30 seconds without a successful status read and clears on recovery. Previously discovered equipment fault sensors retain their IDs after restart. Last Alarm can recover its timestamp from Home Assistant when local history is missing and uses current panel evidence for the cause of an active alarm. The README documents HACS updates and rollback for this fork.
-- **0.4.1** added Fire, Perimeter and Technical to the existing Motion, Door, Window and Opening display types, and renamed the partition diagnostic to **Partition status**.
-- **0.4.2** added a safety-class zone display option for panic inputs. **0.4.4** shortened its original label to HUA.
-- **0.4.3** identified **@vantech14** as maintainer of the Advanced fork in Home Assistant and credited the original developer in the README.
-- **0.4.5** renames the zone option to **Panic** to match the alarm terminology. Existing zone assignments, entity IDs and automations carry over.
-- Simulator tests cover partition polling, restart recovery, part-set assignments and zone display types.
-
-- **0.5.2** sharpens the light and dark logos and icons, uses higher-resolution banners in the README, and removes SVG brand assets for Marketplace compatibility.
-- **0.5.1** refreshes the independent brand artwork, clarifies trademark and affiliation information, and adds Marketplace category and local-network connectivity metadata. Alarm functionality is unchanged from 0.5.0.
-
-See [published releases](https://github.com/vantech14/eaton-scantronic-alarm-monitor-control/releases) for versions available through HACS.
-
-Distributed under the [MIT licence](LICENSE).
-
 ## Installation
 
 Minimum Home Assistant version: **2026.10.1**. Latest supported Home Assistant version: **2026.12.0**.
@@ -87,8 +45,6 @@ be installed as a custom repository before it is listed:
    **Eaton Scantronic Alarm Monitor and Control**.
 
 ### Updating and rolling back with HACS
-
-Publish a GitHub Release for each supported version. Match the tag to the integration manifest version (for example, tag `v0.4.5` for manifest `0.4.5`). Keep older releases published. The repository layout supports installation from the release source without an uploaded ZIP.
 
 For updates, download the new version in HACS and restart Home Assistant. To roll back, open this repository in HACS, choose **Redownload**, select the previous release and restart. Keep your existing Eaton integration entry. If switching from a manual installation, back up local edits before HACS replaces the files. Restore your previous part-set options or keypad labels if you roll back to a version with a fixed Custom Bypass mapping.
 
@@ -222,10 +178,39 @@ No installer/web login, `ssid` session or keypad simulation is used.
 Report issues at https://github.com/vantech14/eaton-scantronic-alarm-monitor-control/issues with your panel
 model, firmware, HA version and sanitized logs. Never post credentials or raw HAR files.
 
+## Acknowledgements
+
+Special thanks to **[@a-mavrides](https://github.com/a-mavrides)**, the original developer of the [Eaton BMS integration](https://github.com/a-mavrides/eaton-bms-ha), whose work made this project possible.
+
+Eaton Scantronic Alarm Monitor and Control is distributed under the [MIT licence](LICENSE).
+
 ## Support development
 
-Thanks to [@a-mavrides](https://github.com/a-mavrides) for creating the origional Eaton BMS Integration. This integration adds new features.
-
-This is a free, open-source community project. If you find the Eaton Scantronic Alarm Monitor and Control integration useful and would like to support ongoing development, testing and documentation of this fork, you can [buy me a coffee](https://buymeacoffee.com/vantech14). Contributions are entirely optional; all integration features remain available to everyone.
+This is a free, open-source community project. If you find the Eaton Scantronic Alarm Monitor and Control integration useful and would like to support ongoing development, testing and documentation of this integration, you can [buy me a coffee](https://buymeacoffee.com/vantech14). Contributions are entirely optional; all integration features remain available to everyone.
 
 [![Buy me a coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/vantech14)
+
+## Trademark and affiliation notice
+
+This is an independent, unofficial, community-developed integration for Home Assistant. It is not affiliated with, endorsed by, sponsored by or supported by Eaton.
+
+Eaton and Scantronic are trademarks of their respective owners and are referenced solely to identify compatible products and systems.
+
+The integration's branding and artwork are independently created and do not represent official Eaton or Scantronic branding.
+
+## Important notice
+
+> [!WARNING]
+> **Security system integration – important information**
+>
+> Eaton Scantronic Alarm Monitor and Control is an independent, unofficial integration and is not affiliated with, endorsed by or supported by Eaton or Scantronic.
+>
+> This software is provided **AS IS**, without warranty. It must not be relied upon as the sole means of monitoring, controlling or receiving notifications from a security or life-safety system.
+>
+> Home Assistant, network connectivity, integration failures or software updates may result in delayed, incorrect or unavailable alarm status, notifications or control.
+>
+> Users are responsible for verifying correct operation, securing access to Home Assistant, ensuring that any associated automations operate safely, and maintaining the functionality of their alarm system.
+>
+> This integration is not a substitute for the manufacturer's approved alarm controls, keypads, signalling equipment or professional alarm monitoring services.
+>
+> Please review the [MIT licence](LICENSE) before installing or using this integration.
