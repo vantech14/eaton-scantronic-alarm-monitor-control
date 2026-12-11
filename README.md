@@ -11,8 +11,6 @@
 
 Monitor and control an Eaton Scantronic i-on alarm panel from Home Assistant over your local network. The integration uses the panel’s HTTPS BMS API and has been used with the i-on40H+ on firmware 7.07.01.
 
-Thanks to [@a-mavrides](https://github.com/a-mavrides) for creating the [original Eaton BMS integration](https://github.com/a-mavrides/eaton-bms-ha). This fork adds new features.
-
 **HACS custom repository URL** · `https://github.com/vantech14/eaton-scantronic-alarm-monitor-control`  
 [Installation](#installation) · [Releases](https://github.com/vantech14/eaton-scantronic-alarm-monitor-control/releases) · [Report an issue](https://github.com/vantech14/eaton-scantronic-alarm-monitor-control/issues)
 
@@ -71,10 +69,6 @@ Click the button to open the integration in your own Home Assistant Marketplace 
 See [published releases](https://github.com/vantech14/eaton-scantronic-alarm-monitor-control/releases) for versions available through HACS.
 
 Distributed under the [MIT licence](LICENSE).
-
-## Upgrading from 0.4.x
-
-The integration domain changes from `eaton_bms` to `scantronic_alarm`. Existing installations should stay on 0.4.5 until the migration procedure has been tested. Keep the existing configuration entry and take a full Home Assistant backup before upgrading.
 
 ## Installation
 
@@ -228,6 +222,8 @@ Report issues at https://github.com/vantech14/eaton-scantronic-alarm-monitor-con
 model, firmware, HA version and sanitized logs. Never post credentials or raw HAR files.
 
 ## Support development
+
+Thanks to [@a-mavrides](https://github.com/a-mavrides) for creating the origional Eaton BMS Integration. This integration adds new features.
 
 This is a free, open-source community project. If you find the Eaton Scantronic Alarm Monitor and Control integration useful and would like to support ongoing development, testing and documentation of this fork, you can [buy me a coffee](https://buymeacoffee.com/vantech14). Contributions are entirely optional; all integration features remain available to everyone.
 
