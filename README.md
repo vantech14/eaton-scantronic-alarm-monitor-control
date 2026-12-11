@@ -2,7 +2,7 @@
 
 [![Buy me a coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/vantech14)
 
-**Integration version 0.5.1**
+**Integration version 0.5.2**
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="custom_components/scantronic_alarm/brand/dark_logo@2x.png">
@@ -64,6 +64,7 @@ Click the button to open the integration in your own Home Assistant Marketplace 
 - **0.4.5** renames the zone option to **Panic** to match the alarm terminology. Existing zone assignments, entity IDs and automations carry over.
 - Simulator tests cover partition polling, restart recovery, part-set assignments and zone display types.
 
+- **0.5.2** sharpens the light and dark logos and icons, uses higher-resolution banners in the README, and removes SVG brand assets for Marketplace compatibility.
 - **0.5.1** refreshes the independent brand artwork, clarifies trademark and affiliation information, and adds Marketplace category and local-network connectivity metadata. Alarm functionality is unchanged from 0.5.0.
 
 See [published releases](https://github.com/vantech14/eaton-scantronic-alarm-monitor-control/releases) for versions available through HACS.
