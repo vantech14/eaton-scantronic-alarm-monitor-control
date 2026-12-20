@@ -37,7 +37,7 @@ Monitor and control an Eaton Scantronic i-on alarm panel from Home Assistant ove
 
 ## Installation
 
-Minimum Home Assistant version: **2026.10.1**. Latest supported Home Assistant version: **2026.12.0**.
+Supports Home Assistant **2026.10.1 or later**, including the latest stable release.
 
 ### Marketplace and HACS
 
@@ -158,7 +158,7 @@ Local BMS discovery and disarmed PIR/restore events have been physically confirm
 on an **i-on40H+ running firmware 8.00.34**, with 10 zones including an upstairs
 expander. Other panels/firmware require compatibility testing.
 
-Marketplace installation tests use Home Assistant **2026.12.0**. The alarm test suite uses Home Assistant **2026.10.1** and Python **3.14** with native
+Marketplace installation tests use Home Assistant **2026.12.3**. The alarm test suite uses Home Assistant **2026.10.1** and Python **3.14** with native
 HA setup/services and a loopback HTTPS simulator. Tests cover authentication and
 certificate trust, PIR feedback, reconnect, discovery, commands, fault classification,
 readiness, persistent last-alarm records, countdowns without added requests,
