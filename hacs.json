@@ -1,5 +1,8 @@
 {
   "name": "Eaton Scantronic Alarm Monitor and Control",
   "homeassistant": "2026.10.1",
-  "render_readme": true
+  "render_readme": true,
+  "zip_release": true,
+  "filename": "scantronic_alarm.zip",
+  "hide_default_branch": true
 }

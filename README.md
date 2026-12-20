@@ -1,6 +1,21 @@
 # Eaton Scantronic Alarm Monitor and Control
 
-**Integration version 0.5.3**
+<!-- ha-marketplace:exclude-start -->
+[![Open Eaton Scantronic in Home Assistant Marketplace](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=vantech14&repository=eaton-scantronic-alarm-monitor-control&category=integration)
+[![Download the latest Eaton Scantronic ZIP](https://img.shields.io/badge/Download_latest_ZIP-087F5B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vantech14/eaton-scantronic-alarm-monitor-control/releases/latest/download/scantronic_alarm.zip)
+
+Open the integration in Home Assistant Marketplace and add the custom repository if prompted. See [installation and upgrades](#installation) for HACS and manual setup.
+<!-- ha-marketplace:exclude-end -->
+
+[![Latest GitHub release](https://img.shields.io/github/v/release/vantech14/eaton-scantronic-alarm-monitor-control?label=Release)](https://github.com/vantech14/eaton-scantronic-alarm-monitor-control/releases/latest)
+[![ZIP downloads for the latest release](https://img.shields.io/github/downloads/vantech14/eaton-scantronic-alarm-monitor-control/latest/scantronic_alarm.zip.svg?displayAssetName=false&label=Latest%20ZIP%20downloads&color=0078A8)](https://github.com/vantech14/eaton-scantronic-alarm-monitor-control/releases/latest)
+[![ZIP downloads across all releases](https://img.shields.io/github/downloads/vantech14/eaton-scantronic-alarm-monitor-control/scantronic_alarm.zip.svg?displayAssetName=false&label=Total%20ZIP%20downloads&color=0078A8)](https://github.com/vantech14/eaton-scantronic-alarm-monitor-control/releases)
+
+These are GitHub download counts for `scantronic_alarm.zip`. Marketplace installs and updates use this file from v0.5.4 onward. Counts can lag and include repeat downloads. Opening Marketplace and using **Code → Download ZIP** do not count.
+
+[![HACS and Hassfest on main](https://github.com/vantech14/eaton-scantronic-alarm-monitor-control/actions/workflows/validate.yaml/badge.svg?branch=main)](https://github.com/vantech14/eaton-scantronic-alarm-monitor-control/actions/workflows/validate.yaml?query=branch%3Amain)
+[![Alarm regression tests on main](https://github.com/vantech14/eaton-scantronic-alarm-monitor-control/actions/workflows/tests.yaml/badge.svg?branch=main)](https://github.com/vantech14/eaton-scantronic-alarm-monitor-control/actions/workflows/tests.yaml?query=branch%3Amain)
+[![Marketplace installation on main](https://github.com/vantech14/eaton-scantronic-alarm-monitor-control/actions/workflows/marketplace.yaml/badge.svg?branch=main)](https://github.com/vantech14/eaton-scantronic-alarm-monitor-control/actions/workflows/marketplace.yaml?query=branch%3Amain)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="custom_components/scantronic_alarm/brand/dark_logo@2x.png">
@@ -8,15 +23,6 @@
 </picture>
 
 Monitor and control an Eaton Scantronic i-on alarm panel from Home Assistant over your local network. The integration uses the panel’s HTTPS BMS API and has been used with the i-on40H+ on firmware 7.07.01.
-
-**HACS custom repository URL** · `https://github.com/vantech14/eaton-scantronic-alarm-monitor-control`  
-[Installation](#installation) · [Releases](https://github.com/vantech14/eaton-scantronic-alarm-monitor-control/releases) · [Report an issue](https://github.com/vantech14/eaton-scantronic-alarm-monitor-control/issues)
-
-<!-- ha-marketplace:exclude-start -->
-[![Open in Home Assistant Marketplace](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=vantech14&repository=eaton-scantronic-alarm-monitor-control&category=integration)
-
-Click the button to open the integration in your own Home Assistant Marketplace and add it as a custom repository if prompted. Review the [installation and upgrade instructions](#installation) before installing.
-<!-- ha-marketplace:exclude-end -->
 
 ## What the integration provides
 
@@ -33,6 +39,14 @@ Click the button to open the integration in your own Home Assistant Marketplace 
 
 Minimum Home Assistant version: **2026.10.1**. Latest supported Home Assistant version: **2026.12.0**.
 
+### Marketplace and HACS
+
+On Home Assistant versions with Marketplace, use **Settings → Marketplace → Add from link**. Add this custom repository as an integration and install the latest stable release.
+
+`https://github.com/vantech14/eaton-scantronic-alarm-monitor-control`
+
+Restart Home Assistant. For a fresh install, open **Settings → Devices & services → Add integration** and search for **Eaton Scantronic Alarm Monitor and Control**. For an existing installation under `scantronic_alarm`, keep the current entry.
+
 ### HACS custom repository
 
 Default HACS store inclusion is subject to maintainer review. The repository can
@@ -44,16 +58,19 @@ be installed as a custom repository before it is listed:
 4. Open **Settings → Devices & services → Add integration** and search for
    **Eaton Scantronic Alarm Monitor and Control**.
 
-### Updating and rolling back with HACS
+### Updates, beta testing and rollback
 
 For updates, download the new version in HACS and restart Home Assistant. To roll back, open this repository in HACS, choose **Redownload**, select the previous release and restart. Keep your existing Eaton integration entry. If switching from a manual installation, back up local edits before HACS replaces the files. Restore your previous part-set options or keypad labels if you roll back to a version with a fixed Custom Bypass mapping.
 
+Published betas are GitHub pre-releases. In Marketplace, enable beta versions for this repository if you want to test one. Back up Home Assistant first and keep another way to operate the alarm available. To return to stable, disable beta versions, explicitly reinstall the stable release and restart.
+
+For SSH testing, replace the complete integration folder as described below. Marketplace may still display the version it last installed. Pause automatic updates while testing because the next managed install will replace your manual files.
+
 ### Manual installation
 
-Download the repository/release source ZIP. Copy `custom_components/scantronic_alarm/`
-into your HA configuration directory, including its `brand/` and `translations/`
-folders. The manifest should be at `/config/custom_components/scantronic_alarm/manifest.json`.
-Restart HA and add the integration through Devices & services. No YAML is required.
+1. Download [scantronic_alarm.zip](https://github.com/vantech14/eaton-scantronic-alarm-monitor-control/releases/latest/download/scantronic_alarm.zip) from the latest stable release. From v0.5.4, the ZIP contains `manifest.json` at its root. For older releases or GitHub source archives, use the contents of `custom_components/scantronic_alarm/` inside the archive.
+2. Back up any existing folder outside `custom_components`. Replace `/config/custom_components/scantronic_alarm/` with the extracted contents, including `brand/` and `translations/`. Check that the manifest is at `/config/custom_components/scantronic_alarm/manifest.json`.
+3. Restart Home Assistant. Only add the integration under **Devices & services** for a fresh installation. No YAML is required.
 
 When upgrading a previous manual installation within the same integration domain, replace the integration files and
 restart. Keep the existing integration entry; credentials, trusted certificate
@@ -141,7 +158,7 @@ Local BMS discovery and disarmed PIR/restore events have been physically confirm
 on an **i-on40H+ running firmware 8.00.34**, with 10 zones including an upstairs
 expander. Other panels/firmware require compatibility testing.
 
-The test suite uses Home Assistant **2026.10.1** and Python **3.14** with native
+Marketplace installation tests use Home Assistant **2026.12.0**. The alarm test suite uses Home Assistant **2026.10.1** and Python **3.14** with native
 HA setup/services and a loopback HTTPS simulator. Tests cover authentication and
 certificate trust, PIR feedback, reconnect, discovery, commands, fault classification,
 readiness, persistent last-alarm records, countdowns without added requests,
